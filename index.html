@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkyRoute Airlines</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>SkyRoute Airlines</h1>
+    <nav>
+      <ul>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Fly the world with comfort & confidence</h2>
+    <p>Book your next adventure today</p>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Flight</h2>
+    <form>
+      <label for="from">From:</label>
+      <input type="text" id="from" placeholder="City or Airport" required />
+
+      <label for="to">To:</label>
+      <input type="text" id="to" placeholder="Destination" required />
+
+      <label for="departure">Departure Date:</label>
+      <input type="date" id="departure" required />
+
+      <label for="return">Return Date:</label>
+      <input type="date" id="return" />
+
+      <label for="class">Class:</label>
+      <select id="class">
+        <option>Economy</option>
+        <option>Business</option>
+        <option>First Class</option>
+      </select>
+
+      <button type="submit">Search Flights</button>
+    </form>
+  </section>
+
+  <section id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="dest-grid">
+      <div class="card">
+        <h3>New York</h3>
+        <p>From $199</p>
+      </div>
+      <div class="card">
+        <h3>London</h3>
+        <p>From $249</p>
+      </div>
+      <div class="card">
+        <h3>Tokyo</h3>
+        <p>From $299</p>
+      </div>
+      <div class="card">
+        <h3>Dubai</h3>
+        <p>From $279</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@skyroute.com</p>
+    <p>Phone: +1 (800) 123-4567</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SkyRoute Airlines. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+
